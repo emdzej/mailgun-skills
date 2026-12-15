@@ -18,7 +18,8 @@ with a dry run and a human approving every message, and confirm delivery from th
    ```
 
    On other systems, export `MAILGUN_API_KEY` from a secret manager instead.
-3. Install for Claude Code:
+3. Install. The skills follow the [Agent Skills](https://agentskills.io/specification) format, so any client that
+   reads it can use them; keep both skill folders side by side. For Claude Code:
 
    ```bash
    ln -s "$PWD/skills/mailgun-api" ~/.claude/skills/mailgun-api
